@@ -2,6 +2,7 @@
 This is how you can Integrate Google Gemini AI with NodeJS.  
 
 First Install the SDK
+![My Image](./src/demo.png)
 for Node JS
 npm install @google/genai
 
